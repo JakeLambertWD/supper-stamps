@@ -1,0 +1,85 @@
+.filters {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 20px 12px;
+  background-color: var(--album-ground);
+}
+
+.filter {
+  height: 44px;
+  /* Josefin Sans sits high on its line, so nudge it down to look centred. */
+  padding: 3px 15px 0;
+  border: 2px solid #ffffff;
+  border-radius: 22px;
+  background: transparent;
+  color: #ffffff;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.filter[aria-pressed="true"] {
+  background: #ffffff;
+  color: var(--album-ground);
+}
+
+.filter:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Keeps the three filters on one row on the narrowest phones. */
+@media (max-width: 359px) {
+  .filters {
+    gap: 6px;
+  }
+
+  .filter {
+    padding-inline: 8px;
+    font-size: 0.9375rem;
+  }
+}
+
+/* Stamp sizes stay multiples of 12px so the perforations meet the edges. */
+.stamps {
+  --stamp-width: 144px;
+  --stamp-height: 192px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, var(--stamp-width));
+  justify-content: center;
+  gap: 14px;
+  margin: 0;
+  padding: 6px 0 40px;
+  list-style: none;
+}
+
+@media (min-width: 360px) {
+  .stamps {
+    --stamp-width: 156px;
+  }
+}
+
+@media (min-width: 375px) {
+  .stamps {
+    --stamp-width: 168px;
+    --stamp-height: 204px;
+  }
+}
+
+@media (min-width: 768px) {
+  .stamps {
+    --stamp-width: 216px;
+    --stamp-height: 264px;
+
+    justify-content: start;
+    gap: 20px;
+    padding-inline: 20px;
+  }
+}

@@ -1,0 +1,89 @@
+.open,
+.cancel,
+.confirm {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 2px solid currentColor;
+  border-radius: 22px;
+  background: none;
+  font: inherit;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.open span,
+.cancel span,
+.confirm span {
+  /* Josefin Sans sits high on its line, so nudge it down to look centred. */
+  display: block;
+  padding-top: 3px;
+}
+
+.open:focus-visible,
+.cancel:focus-visible,
+.confirm:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.open {
+  display: block;
+  margin: 24px auto 32px;
+  color: #ffffff;
+}
+
+.open:hover {
+  background-color: rgb(0 0 0 / 20%);
+}
+
+/* Doubled class names outrank Mantine's own Modal styles. */
+.dialog.dialog {
+  border-radius: 20px;
+  background-color: var(--sheet-ground);
+  color: var(--sheet-ink);
+}
+
+.header.header {
+  padding: 20px 16px 4px;
+  background-color: var(--sheet-ground);
+}
+
+.title.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.message {
+  margin: 0 0 12px;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.cancel,
+.confirm {
+  flex: 1 1 auto;
+}
+
+.cancel {
+  color: var(--sheet-ink);
+}
+
+.confirm {
+  border-color: #b3261e;
+  background-color: #b3261e;
+  color: #ffffff;
+}
+
+.cancel:disabled,
+.confirm:disabled {
+  cursor: progress;
+}

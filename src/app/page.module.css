@@ -1,0 +1,55 @@
+.page {
+  max-width: 1200px;
+  margin-inline: auto;
+  color: #ffffff;
+}
+
+.header {
+  padding: 28px 20px 8px;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2.125rem, 10.25vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.intro {
+  margin: 8px 0 0;
+  font-size: 1.0625rem;
+  line-height: 1.4;
+}
+
+/* Floats within reach of a thumb. Sticky, so it never covers the last stamps. */
+.add {
+  position: sticky;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  display: grid;
+  place-items: center;
+  width: max-content;
+  min-height: 52px;
+  margin: 0 20px 24px auto;
+  padding-inline: 24px;
+  border-radius: 26px;
+  background-color: var(--focus-ring);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 35%);
+  color: #14213d;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.add span {
+  /* Josefin Sans sits high on its line, so nudge it down to look centred. */
+  padding-top: 3px;
+}
+
+.add:hover {
+  text-decoration: underline;
+}
+
+.add:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}

@@ -1,0 +1,219 @@
+/* The --country-* colours are set on the page itself, from countryStyles.ts. */
+.page {
+  --page-ground: var(--country-page, var(--album-ground));
+  --paper-ground: var(--country-paper, var(--sheet-ground));
+  --paper-ink: color-mix(in srgb, var(--page-ground) 25%, #111111);
+  --panel-ground: var(--country-panel, var(--sheet-rule));
+  --heading-ink: var(--page-ground);
+
+  /* Keeps the recipe's bottom margin inside, so the colour reaches the end of the page. */
+  display: flow-root;
+  min-height: 100dvh;
+  background-color: var(--page-ground);
+}
+
+:global([data-mantine-color-scheme="dark"]) .page {
+  --page-ground: color-mix(in srgb, var(--country-page, var(--album-ground)) 45%, #000000);
+  --paper-ground: color-mix(in srgb, var(--country-page, var(--sheet-ground)) 24%, #121212);
+  --paper-ink: #f7f4ee;
+  --panel-ground: color-mix(in srgb, var(--country-panel, var(--sheet-rule)) 26%, #0c0c0c);
+  --heading-ink: color-mix(in srgb, var(--country-panel, #ffffff) 80%, #ffffff);
+}
+
+.content {
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.topBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 12px;
+  padding: 6px 20px;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: #ffffff;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.back span {
+  /* Josefin Sans sits high on its line, so nudge it down to look centred. */
+  padding-top: 3px;
+}
+
+.back:hover {
+  text-decoration: underline;
+}
+
+.back:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.recipe {
+  overflow: hidden;
+  background-color: var(--paper-ground);
+  color: var(--paper-ink);
+}
+
+.scene {
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+  /* Shows only when a country has no artwork of its own. */
+  background-color: #b9d4ff;
+  background-position: center;
+  background-size: 280px auto;
+  filter: brightness(var(--stamp-tone));
+}
+
+.dish {
+  width: min(62vw, 260px);
+  height: auto;
+}
+
+/* A white border, so the country's pattern frames the photo like a print. */
+.photo {
+  display: block;
+  width: min(100%, 560px);
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border: 6px solid #ffffff;
+  object-fit: cover;
+}
+
+.label {
+  padding: 16px 20px 12px;
+  background-color: #ffffff;
+  color: var(--stamp-ink);
+  filter: brightness(var(--stamp-tone));
+}
+
+.country {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.title {
+  margin: 2px 0 0;
+  font-size: clamp(1.875rem, 8.5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.summary {
+  padding: 18px 20px 0;
+  font-size: 1.0625rem;
+}
+
+.description,
+.tip {
+  margin: 8px 0 0;
+  line-height: 1.45;
+}
+
+.tip {
+  color: color-mix(in srgb, var(--paper-ink) 80%, var(--paper-ground));
+  font-size: 1rem;
+}
+
+.columns {
+  display: grid;
+  margin-top: 24px;
+}
+
+.ingredientsPanel,
+.method {
+  padding: 26px 20px 32px;
+}
+
+.ingredientsPanel {
+  background-color: var(--panel-ground);
+}
+
+.heading {
+  margin: 0 0 6px;
+  color: var(--heading-ink);
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.ingredientsPanel .heading {
+  color: inherit;
+}
+
+.ingredients,
+.steps {
+  margin: 0;
+  padding: 0;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  list-style: none;
+}
+
+.ingredients li {
+  padding: 10px 0 8px;
+  border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+}
+
+.steps {
+  counter-reset: step;
+}
+
+.steps li {
+  position: relative;
+  padding: 12px 0 14px 44px;
+  border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  counter-increment: step;
+}
+
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  top: 9px;
+  left: 0;
+  color: var(--heading-ink);
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.missing {
+  margin: 0;
+  padding: 28px 20px 40px;
+  font-size: 1.0625rem;
+}
+
+@media (min-width: 768px) {
+  .recipe {
+    margin: 0 20px 40px;
+    border-radius: 20px;
+  }
+
+  .label,
+  .summary {
+    padding-inline: 32px;
+  }
+
+  .columns {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+
+  .ingredientsPanel,
+  .method {
+    padding: 32px 32px 48px;
+  }
+}

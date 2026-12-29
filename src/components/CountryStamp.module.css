@@ -1,0 +1,91 @@
+.stamp {
+  display: block;
+  width: var(--stamp-width);
+  height: var(--stamp-height);
+  padding: 7px;
+  border: 0;
+  background-color: var(--stamp-paper);
+  /* Dots in the page colour bite the perforations out of the paper's edge. */
+  background-image: radial-gradient(circle, var(--album-ground) 3.6px, transparent 4.1px);
+  background-position: -6px -6px;
+  background-size: 12px 12px;
+  color: var(--stamp-ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.stamp:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.paper {
+  display: block;
+  height: 100%;
+  padding: 3px;
+  background-color: var(--stamp-paper);
+}
+
+.picture {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  filter: brightness(var(--stamp-tone));
+}
+
+.scene {
+  display: flex;
+  flex: 1 1 0;
+  min-height: 0;
+  padding: 10px 8px;
+  /* Shows only when a country has no artwork of its own. */
+  background-color: #b9d4ff;
+  background-position: top center;
+  background-size: cover;
+}
+
+.dish {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.label {
+  display: block;
+  padding: 8px 10px 4px;
+  background-color: #ffffff;
+}
+
+.name,
+.count {
+  display: block;
+  font-weight: 700;
+}
+
+.name {
+  font-size: 1.25rem;
+  line-height: 1.1;
+}
+
+.count {
+  font-size: 0.875rem;
+  line-height: 1.3;
+}
+
+@media (min-width: 768px) {
+  .name {
+    font-size: 1.5rem;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .stamp {
+    transition: transform 150ms ease;
+  }
+
+  .stamp:hover {
+    transform: translateY(-3px) rotate(-1deg);
+  }
+}

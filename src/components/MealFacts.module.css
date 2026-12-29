@@ -1,0 +1,15 @@
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.meatFree {
+  color: var(--meat-free-ink);
+}
+
+.source {
+  color: var(--source-ink);
+}

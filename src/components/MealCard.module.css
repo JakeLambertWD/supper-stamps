@@ -1,0 +1,71 @@
+.meal {
+  position: relative;
+  display: grid;
+  grid-template-columns: clamp(84px, 27vw, 112px) minmax(0, 1fr) auto;
+  gap: 14px;
+  padding: 16px 0;
+  border-top: 1px solid var(--sheet-rule);
+}
+
+.dish,
+.photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+.photo {
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.name {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+  line-height: 1.15;
+}
+
+.facts {
+  font-size: 0.875rem;
+}
+
+.link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Stretches the link over the whole card, so anywhere on it can be tapped. */
+.link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.link:focus-visible {
+  outline: none;
+}
+
+.link:focus-visible::after {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: -3px;
+}
+
+.meal:hover .link {
+  text-decoration: underline;
+}
+
+.arrow {
+  align-self: center;
+  color: var(--sheet-ink-soft);
+}
+
+.description,
+.tip {
+  margin: 6px 0 0;
+  line-height: 1.4;
+}
+
+.tip {
+  color: var(--sheet-ink-soft);
+  font-size: 0.875rem;
+}

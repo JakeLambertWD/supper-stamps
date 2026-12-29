@@ -1,0 +1,46 @@
+/* Doubled class names outrank Mantine's own Drawer styles. */
+.inner.inner {
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.content.content {
+  flex: 0 1 600px;
+  height: auto;
+  max-height: 80dvh;
+  border-radius: 20px 20px 0 0;
+  background-color: var(--sheet-ground);
+  color: var(--sheet-ink);
+}
+
+.header.header {
+  padding: 14px 10px 8px 20px;
+  background-color: var(--sheet-ground);
+}
+
+.title.title {
+  font-size: 2.125rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.close.close {
+  --cb-size: 44px;
+  --cb-icon-size: 28px;
+
+  color: var(--sheet-ink);
+}
+
+.close.close:hover {
+  background-color: var(--sheet-rule);
+}
+
+.body.body {
+  padding: 0 20px calc(20px + env(safe-area-inset-bottom));
+}
+
+.meals {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

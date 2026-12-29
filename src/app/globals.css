@@ -1,0 +1,29 @@
+:root {
+  --album-ground: #1f4fc4;
+  --stamp-paper: #ffffff;
+  --stamp-ink: #14213d;
+  --stamp-tone: 100%;
+  --sheet-ground: #ffffff;
+  --sheet-ink: #14213d;
+  --sheet-ink-soft: #4d5873;
+  --sheet-rule: #d5dbea;
+  --meat-free-ink: #1c7040;
+  --source-ink: #a83a10;
+  --focus-ring: #ffd23f;
+}
+
+:root[data-mantine-color-scheme="dark"] {
+  --album-ground: #0f1f52;
+  --stamp-paper: #c4c9d6;
+  --stamp-tone: 86%;
+  --sheet-ground: #182a63;
+  --sheet-ink: #f3f5fc;
+  --sheet-ink-soft: #bcc7e6;
+  --sheet-rule: #35478a;
+  --meat-free-ink: #8edda9;
+  --source-ink: #ffb797;
+}
+
+body {
+  background-color: var(--album-ground);
+}

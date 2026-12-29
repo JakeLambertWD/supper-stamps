@@ -1,0 +1,49 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  max-width: 720px;
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding-inline: 20px;
+  color: #ffffff;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 10px;
+  min-height: 44px;
+  margin-top: 6px;
+  color: #ffffff;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.back span {
+  /* Josefin Sans sits high on its line, so nudge it down to look centred. */
+  padding-top: 3px;
+}
+
+.back:hover {
+  text-decoration: underline;
+}
+
+.back:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.title {
+  margin: 14px 0 0;
+  font-size: clamp(2.125rem, 10vw, 3rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.intro {
+  margin: 10px 0 0;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
