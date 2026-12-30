@@ -51,6 +51,13 @@ export const countryStyles: Record<string, CountryStyle> = {
     panelColour: "#b9d6f5",
     paperColour: "#f5faff",
   },
+  hungary: {
+    labelColour: "#7d1f35",
+    textColour: "#ffffff",
+    pageColour: "#7d1f35",
+    panelColour: "#f3c65f",
+    paperColour: "#fdf6ec",
+  },
   india: {
     labelColour: "#0d6b50",
     textColour: "#ffffff",
@@ -148,6 +155,13 @@ export const countryStyles: Record<string, CountryStyle> = {
     pageColour: "#1467b0",
     panelColour: "#ead9ae",
     paperColour: "#fafaf6",
+  },
+  turkey: {
+    labelColour: "#0b6b78",
+    textColour: "#ffffff",
+    pageColour: "#0b6b78",
+    panelColour: "#f2b5a7",
+    paperColour: "#f2fafa",
   },
   "united-states": {
     labelColour: "#24407f",
