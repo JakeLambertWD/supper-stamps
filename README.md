@@ -1,4 +1,4 @@
-# Meals by Country
+# Garsy's Recipe Book
 
 Dinner ideas grouped by country. Pick a country's stamp to see its meals.
 

@@ -20,7 +20,7 @@ const theme = createTheme({
 });
 
 export const metadata: Metadata = {
-  title: "Meals by Country",
+  title: "Garsy's Recipe Book",
   description: "Dinner ideas grouped by the country they come from.",
 };
 

@@ -12,7 +12,7 @@ export default function HomePage() {
   return (
     <main className={styles.page}>
       <header className={styles.header}>
-        <h1 className={styles.title}>Meals by country</h1>
+        <h1 className={styles.title}>Garsy&apos;s Recipe Book</h1>
         <p className={styles.intro}>Pick a stamp to see what’s for dinner.</p>
       </header>
 

@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: MealPageProps): Promise<Metad
   if (!match) return {};
 
   return {
-    title: `${match.meal.name} | Meals by Country`,
+    title: `${match.meal.name} | Garsy's Recipe Book`,
     description: match.meal.description,
   };
 }

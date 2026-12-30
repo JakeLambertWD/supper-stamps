@@ -7,7 +7,7 @@ import { worldCountries } from "@/utils/worldCountries";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Add a recipe | Meals by Country",
+  title: "Add a recipe | Garsy's Recipe Book",
 };
 
 export default function AddRecipePage() {
